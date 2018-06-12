@@ -1,19 +1,17 @@
 # AsyncLearnlib
 
 ## Install
-`git clone https://github.com/jyp0802/AsyncLearnlib.git`
+* `git clone https://github.com/jyp0802/AsyncLearnlib.git`
+* Make a new [IntelliJ](https://www.jetbrains.com/idea/) Project with the file `code/TCP_learner.java`
+* Add the **learnlib** project
+* Follow steps in [here](https://github.com/LearnLib/learnlib#developing-learnlib) to add the **automatalib** module to the project
 
 ## Run
 #### TCP server
 * `python tcp_server` Run the TCP server either locally or on an external device
 
 #### Learnlib client
-(First time)
-* Open Project
-* Select Code/tcpmodule
-* `Build/Recompile`
-
-(Inside IntelliJ)
+(Inside TCP_learner.java)
 * Set the `String HOST` to either `localhost` (for local TCP server) or `the.i.p.address` of the TCP server
 * Run the `TCP_learner` class
 
